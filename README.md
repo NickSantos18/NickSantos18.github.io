@@ -1,6 +1,6 @@
 # Portfólio · Nicolas Fernandes Santos
 
-Site pessoal feito com HTML, CSS e JavaScript, sem build. As animações usam GSAP + ScrollTrigger, carregados por CDN.
+Site pessoal feito com HTML, CSS e JavaScript, sem build. As animações usam GSAP + ScrollTrigger e a rolagem suave usa Lenis, todos carregados por CDN.
 
 ## Arquivos
 
