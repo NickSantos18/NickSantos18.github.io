@@ -130,17 +130,7 @@ function embaralhar(alvo, duracao = 900) {
 /* =========================================================
    Animações
    ========================================================= */
-let lenis = null;
-
 if (animar) {
-  /* ---------- Rolagem suave ---------- */
-  if (window.Lenis) {
-    lenis = new Lenis({ lerp: 0.09, smoothWheel: true });
-    lenis.on("scroll", ScrollTrigger.update);
-    gsap.ticker.add(t => lenis.raf(t * 1000));
-    gsap.ticker.lagSmoothing(0);
-    lenis.stop();
-  }
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   scrollTo(0, 0);
 
@@ -150,7 +140,7 @@ if (animar) {
   const linhasNome = [...document.querySelectorAll(".hero-nome [data-split]")].map(dividir);
   const obj = { n: 0 };
 
-  const intro = gsap.timeline({ onComplete: () => lenis && lenis.start() });
+  const intro = gsap.timeline();
   intro
     .from(".abertura-nome", { y: 30, opacity: 0, duration: 0.6, ease: "power3.out" }, 0)
     .to(obj, { n: 100, duration: 1.2, ease: "power2.inOut", onUpdate: () => (contador.textContent = Math.round(obj.n)) }, 0)
@@ -170,13 +160,13 @@ if (animar) {
   // Se o navegador atrasar a animação (aba em segundo plano), não prende ninguém na abertura
   setTimeout(() => { if (intro.progress() < 1) intro.progress(1); }, 5000);
 
-  /* ---------- Links internos com rolagem suave ---------- */
+  /* ---------- Links internos deslizam até a seção (a rodinha do mouse rola normal) ---------- */
   document.querySelectorAll('a[href^="#"]').forEach(a =>
     a.addEventListener("click", e => {
       const alvo = document.querySelector(a.getAttribute("href"));
-      if (!alvo || !lenis) return;
+      if (!alvo) return;
       e.preventDefault();
-      lenis.scrollTo(alvo, { offset: -60, duration: 1.6 });
+      scrollTo({ top: alvo.getBoundingClientRect().top + scrollY - 60, behavior: "smooth" });
     })
   );
 
@@ -232,11 +222,12 @@ if (animar) {
   const inclinar = gsap.quickTo(inclinaveis, "skewY", { duration: 0.6, ease: "power3" });
   function aoRolar(vel) {
     if (vel) direcao = vel > 0 ? 1 : -1;
-    impulso = Math.min(12, Math.abs(vel) / (lenis ? 6 : 250));
-    inclinar(gsap.utils.clamp(-3.5, 3.5, vel / (lenis ? -25 : -900)));
+    impulso = Math.min(12, Math.abs(vel) / 250);
+    inclinar(gsap.utils.clamp(-3.5, 3.5, vel / -900));
   }
-  if (lenis) lenis.on("scroll", ({ velocity }) => aoRolar(velocity));
-  else ScrollTrigger.create({ start: 0, end: "max", onUpdate: s => aoRolar(s.getVelocity()) });
+  ScrollTrigger.create({ start: 0, end: "max", onUpdate: s => aoRolar(s.getVelocity()) });
+  // Quando a rolagem para, os blocos inclinados voltam ao normal
+  ScrollTrigger.addEventListener("scrollEnd", () => inclinar(0));
   gsap.ticker.add(() => {
     const meio = faixa.scrollWidth / 2;
     xFaixa -= (1 + impulso) * direcao * 0.8;
@@ -509,10 +500,8 @@ document.querySelectorAll(".zoom").forEach(b =>
     visorImg.src = b.dataset.src;
     visorImg.alt = b.querySelector("img").alt;
     visor.showModal();
-    lenis && lenis.stop();
   })
 );
-visor.addEventListener("close", () => lenis && lenis.start());
 visor.addEventListener("click", e => { if (e.target === visor || e.target.closest(".visor-fechar")) visor.close(); });
 
 /* Um vídeo por vez */

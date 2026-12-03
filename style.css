@@ -337,11 +337,6 @@ main > section > * { max-width: var(--largura); margin-left: auto; margin-right:
    Animações extras
    ========================================================= */
 
-/* Rolagem suave (Lenis) */
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
-.lenis.lenis-stopped { overflow: hidden; }
-
 /* Barra de progresso da página */
 .progresso-pagina { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; pointer-events: none; }
 .progresso-pagina span { display: block; height: 100%; background: var(--espectro); transform: scaleX(0); transform-origin: left; }
