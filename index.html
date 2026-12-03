@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicolas Fernandes Santos · Desenvolvedor</title>
+  <meta name="description" content="Portfólio de Nicolas Fernandes Santos, estudante de Desenvolvimento de Sistemas no SENAI-SP. Criador do Spectra Link Guard, verificador de links suspeitos.">
+  <meta property="og:title" content="Nicolas Fernandes Santos · Desenvolvedor">
+  <meta property="og:description" content="Sistemas web, apps e o Spectra Link Guard, um verificador de golpes por link.">
+  <meta property="og:image" content="https://nicksantos18.github.io/midia/spectra-demo.jpg">
+  <meta property="og:url" content="https://nicksantos18.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#120c24">
+  <link rel="icon" href="midia/foto.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="sem-js">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Abertura -->
+  <div class="abertura" aria-hidden="true">
+    <div class="abertura-num"><span id="abertura-contador">0</span></div>
+    <div class="abertura-nome">Nicolas Fernandes Santos</div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Voltar ao início">
+      <img src="midia/foto.jpg" alt="" width="34" height="34">
+      <span>Nicolas<b>.</b></span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#spectra">Spectra</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a class="nav-cta" href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <canvas class="hero-ondas" aria-hidden="true"></canvas>
+
+      <div class="hero-conteudo">
+        <p class="hero-status"><span class="ponto"></span> Estudante de Desenvolvimento de Sistemas · SENAI-SP</p>
+
+        <h1 class="hero-nome" aria-label="Nicolas Fernandes Santos">
+          <span class="linha-nome" data-split>Nicolas</span>
+          <span class="linha-nome contorno" data-split>Fernandes</span>
+          <span class="linha-nome" data-split="linha">Santos</span>
+        </h1>
+
+        <div class="hero-rodape">
+          <p class="hero-intro">
+            Faço sistemas web, apps e, principalmente, ferramentas que ajudam as pessoas
+            a perceber um golpe antes de clicar nele.
+          </p>
+          <div class="hero-acoes">
+            <a class="botao magnetico" href="#spectra">Ver meu melhor projeto</a>
+            <a class="botao botao-linha magnetico" href="https://www.linkedin.com/in/nicolas-fernandes123/" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>
+              LinkedIn
+            </a>
+            <a class="botao botao-linha magnetico" href="https://github.com/NickSantos18" target="_blank" rel="noopener">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero-foto">
+        <img src="midia/foto.jpg" alt="Foto de Nicolas" width="320" height="320">
+        <svg class="anel" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circulo" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+          <text><textPath href="#circulo">desenvolvedor em formação ✦ SENAI-SP ✦ segurança ✦ web ✦ mobile ✦ </textPath></text>
+        </svg>
+      </figure>
+
+      <a class="hero-rolar" href="#numeros" aria-label="Rolar para baixo"><span></span></a>
+    </section>
+
+    <!-- ================= FAIXA ================= -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>JavaScript</span><i>✦</i><span>PHP</span><i>✦</i><span>React Native</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>MySQL</span><i>✦</i><span>Docker</span><i>✦</i><span>Figma</span><i>✦</i><span>Git</span><i>✦</i>
+        <span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>JavaScript</span><i>✦</i><span>PHP</span><i>✦</i><span>React Native</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>MySQL</span><i>✦</i><span>Docker</span><i>✦</i><span>Figma</span><i>✦</i><span>Git</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= NÚMEROS ================= -->
+    <section class="numeros" id="numeros" aria-label="Em números">
+      <div class="numero"><strong data-contar="71">71</strong><span>repositórios públicos no GitHub</span></div>
+      <div class="numero"><strong data-contar="21">21</strong><span>meses desde o primeiro commit</span></div>
+      <div class="numero"><strong data-contar="5">5</strong><span>camadas de análise no Spectra</span></div>
+      <div class="numero"><strong data-contar="1">1</strong><span>sistema no ar, com usuários reais</span></div>
+    </section>
+
+    <!-- ================= SPECTRA ================= -->
+    <section class="spectra" id="spectra" aria-labelledby="spectra-titulo">
+      <div class="spectra-cabeca">
+        <p class="rotulo">Projeto principal</p>
+        <h2 id="spectra-titulo" class="titulo-gigante" data-split="linha">Spectra</h2>
+        <p class="spectra-lema">Descubra o golpe antes do clique.</p>
+        <p class="spectra-texto">
+          Um verificador de links suspeitos. Você cola uma URL e recebe um laudo em português simples:
+          quais sinais de golpe o endereço tem, nota de risco de 0 a 100 e o que foi possível verificar.
+          Fiz o back-end, o front-end, o banco, o deploy e até os vídeos.
+        </p>
+        <div class="hero-acoes">
+          <a class="botao magnetico" href="https://spectra-jo6j.onrender.com" target="_blank" rel="noopener">Abrir o Spectra</a>
+          <a class="botao botao-linha magnetico" href="https://github.com/NickSantos18/Spectra_" target="_blank" rel="noopener">Ver o código</a>
+        </div>
+        <p class="nota">Hospedado no plano gratuito do Render: o primeiro acesso pode levar uns 30 segundos.</p>
+      </div>
+
+      <!-- Demo em vídeo dentro de uma janela de navegador -->
+      <div class="navegador" data-escala>
+        <div class="navegador-barra" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <span>spectra-jo6j.onrender.com</span>
+        </div>
+        <video class="navegador-video" src="midia/spectra-demo.mp4" poster="midia/spectra-demo.jpg"
+               autoplay muted loop playsinline preload="metadata"
+               aria-label="Demonstração do Spectra analisando um link falso do Itaú"></video>
+      </div>
+
+      <!-- Camadas -->
+      <div class="camadas">
+        <h3 class="subtitulo">Como ele investiga um link</h3>
+        <ol class="camadas-lista">
+          <li><span class="camada-n">1</span><div><b>Estrutura da URL</b><p>IP disfarçado, marca de banco colada no domínio, terminação suspeita, punycode. Tudo offline.</p></div></li>
+          <li><span class="camada-n">2</span><div><b>Certificado</b><p>Um único handshake TLS na porta 443 para ler o certificado público.</p></div></li>
+          <li><span class="camada-n">3</span><div><b>Reputação</b><p>Consulta listas públicas de ameaças como PhishTank e URLhaus.</p></div></li>
+          <li><span class="camada-n">4</span><div><b>Registro</b><p>Idade e dono do domínio por RDAP, mais DNS e e-mail.</p></div></li>
+          <li><span class="camada-n">5</span><div><b>Visita controlada</b><p>Abre como um navegador anônimo sem executar nada e procura formulários de senha, iframes ocultos e scripts ofuscados.</p></div></li>
+        </ol>
+      </div>
+
+      <!-- Prints -->
+      <div class="galeria-spectra">
+        <button class="print zoom p-grande" data-src="midia/spectra-inicio.jpg" aria-label="Ampliar a página inicial do Spectra">
+          <img src="midia/spectra-inicio.jpg" alt="Página inicial do Spectra: Descubra o golpe antes do clique" loading="lazy">
+        </button>
+        <button class="print zoom" data-src="midia/spectra-veredito.jpg" aria-label="Ampliar o veredito do laudo">
+          <img src="midia/spectra-veredito.jpg" alt="Laudo do Spectra com o veredito Sinais críticos: evite este endereço" loading="lazy">
+        </button>
+        <button class="print zoom p-larga" data-src="midia/spectra-evidencias.jpg" aria-label="Ampliar as evidências do laudo">
+          <img src="midia/spectra-evidencias.jpg" alt="Evidências do laudo: idade do domínio, certificado, motores de ameaça, DNS e origem do servidor" loading="lazy">
+        </button>
+      </div>
+
+      <!-- Analisador simplificado -->
+      <div class="analisador" aria-labelledby="analisador-titulo">
+        <div class="analisador-texto">
+          <h3 id="analisador-titulo" class="subtitulo">Teste aqui mesmo</h3>
+          <p>Uma versão de bolso do Spectra, que olha só a estrutura do link. Roda no seu navegador: nada é enviado nem aberto.</p>
+        </div>
+        <div class="analisador-caixa">
+          <form id="form-link" autocomplete="off">
+            <label class="sr" for="campo-link">Endereço para analisar</label>
+            <input id="campo-link" name="link" type="text" inputmode="url" spellcheck="false" placeholder="cole um link aqui">
+            <button type="submit">Analisar</button>
+          </form>
+          <p class="exemplos">Experimente:
+            <button type="button" data-exemplo="https://nubank-desbloqueio-pix.top/conta">nubank-desbloqueio-pix.top</button>
+            <button type="button" data-exemplo="http://0x7f000001/login">http://0x7f000001/login</button>
+            <button type="button" data-exemplo="https://bradescco-segunda-via.xyz">bradescco-segunda-via.xyz</button>
+            <button type="button" data-exemplo="https://github.com/NickSantos18">github.com/NickSantos18</button>
+          </p>
+          <div id="laudo" class="laudo" aria-live="polite" hidden></div>
+        </div>
+      </div>
+
+      <!-- Vídeos -->
+      <div class="videos">
+        <div class="videos-cabeca">
+          <h3 class="subtitulo">Vídeos que eu produzi para o projeto</h3>
+          <p>A apresentação completa e três reels para redes sociais explicando golpes por link, animados em código com Remotion.</p>
+        </div>
+        <div class="videos-grade">
+          <figure class="video-apresentacao">
+            <video controls preload="none" playsinline poster="midia/spectra-apresentacao.jpg" src="midia/spectra-apresentacao.mp4"></video>
+            <figcaption>Apresentação do Spectra · 2 min</figcaption>
+          </figure>
+          <div class="reels">
+            <figure class="celular">
+              <video controls preload="none" playsinline poster="midia/reel-01-link-falso.jpg" src="midia/reel-01-link-falso.mp4"></video>
+              <figcaption>Link falso?</figcaption>
+            </figure>
+            <figure class="celular">
+              <video controls preload="none" playsinline poster="midia/reel-02-phishing-smishing-vishing.jpg" src="midia/reel-02-phishing-smishing-vishing.mp4"></video>
+              <figcaption>Phishing, smishing e vishing</figcaption>
+            </figure>
+            <figure class="celular">
+              <video controls preload="none" playsinline poster="midia/reel-03-o-que-acontece-no-clique.jpg" src="midia/reel-03-o-que-acontece-no-clique.mp4"></video>
+              <figcaption>O que acontece no clique</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <h3 class="subtitulo">Por dentro</h3>
+        <ul class="stack-lista">
+          <li><b>Back-end</b> Python e FastAPI, com testes em pytest</li>
+          <li><b>Banco</b> PostgreSQL em produção e SQLite no desenvolvimento</li>
+          <li><b>Segurança</b> senhas em Argon2id, login Google com PKCE, CSP com nonce</li>
+          <li><b>Privacidade</b> baixar e excluir todos os dados da conta, no espírito da LGPD</li>
+          <li><b>Comunidade</b> blog, curtidas, comentários, notificações e painel de admin</li>
+          <li><b>Deploy</b> Docker no Render, com e-mail pela API da Brevo</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROJETOS (rolagem horizontal) ================= -->
+    <section class="projetos" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="projetos-pin">
+        <div class="projetos-cabeca">
+          <p class="rotulo">Outros projetos</p>
+          <h2 id="projetos-titulo" class="titulo-grande">O que mais eu construí</h2>
+          <p class="dica-rolar" aria-hidden="true">Continue rolando <span>⟶</span></p>
+        </div>
+
+        <div class="trilho">
+          <article class="cartao" style="--tom:#e8d1a7">
+            <div class="cartao-midia">
+              <button class="print zoom" data-src="midia/lumiere-pacotes.jpg" aria-label="Ampliar a página de pacotes do Lumière Decor"><img src="midia/lumiere-pacotes.jpg" alt="Página de pacotes esportivos do Lumière Decor" loading="lazy"></button>
+              <button class="print zoom mini" data-src="midia/lumiere-identidade.jpg" aria-label="Ampliar a identidade visual do Lumière Decor"><img src="midia/lumiere-identidade.jpg" alt="Identidade visual: tipografia e cores do Lumière Decor" loading="lazy"></button>
+            </div>
+            <div class="cartao-texto">
+              <p class="cartao-selo">Projeto Integrador · SENAI-SP · equipe de 6</p>
+              <h3><a href="https://github.com/NickSantos18/Lumiere_Decor" target="_blank" rel="noopener">Lumière Decor</a></h3>
+              <p>Plataforma de aluguel de decoração para eventos: catálogo, carrinho, orçamento automático e painel do administrador. Feito com SCRUM em três sprints, do protótipo no Figma até o sistema rodando.</p>
+              <ul class="tags"><li>PHP 8</li><li>MySQL</li><li>Bootstrap 5</li><li>Figma</li><li>SCRUM</li></ul>
+            </div>
+          </article>
+
+          <article class="cartao" style="--tom:#ff6b7a">
+            <div class="cartao-midia">
+              <button class="print zoom" data-src="midia/pokemon-login.jpg" aria-label="Ampliar a tela de login do Pokémon PC"><img src="midia/pokemon-login.jpg" alt="Tela de login do Pokémon PC" loading="lazy"></button>
+              <button class="print zoom mini" data-src="midia/pokemon-painel.jpg" aria-label="Ampliar o painel do Pokémon PC"><img src="midia/pokemon-painel.jpg" alt="Painel de entrada de Pokémon no PC" loading="lazy"></button>
+            </div>
+            <div class="cartao-texto">
+              <p class="cartao-selo">Sistema web</p>
+              <h3><a href="https://github.com/NickSantos18/pokemon_php" target="_blank" rel="noopener">Pokémon PC</a></h3>
+              <p>Central de armazenamento com login, criação de usuário, busca e registro de entradas e saídas, tudo ligado a um banco MySQL.</p>
+              <ul class="tags"><li>PHP</li><li>MySQL</li><li>Sessões</li></ul>
+            </div>
+          </article>
+
+          <article class="cartao" style="--tom:#3fd0c0">
+            <div class="cartao-midia">
+              <button class="print zoom" data-src="midia/vale-console.jpg" aria-label="Ampliar o console de monitoramento"><img src="midia/vale-console.jpg" alt="Console de monitoramento de trânsito com mapa e ferramentas de bloqueio e atenção" loading="lazy"></button>
+              <button class="print zoom mini" data-src="midia/vale-agendamento.jpg" aria-label="Ampliar o sistema de transporte interno"><img src="midia/vale-agendamento.jpg" alt="Sistema de transporte interno com mapa de linhas" loading="lazy"></button>
+            </div>
+            <div class="cartao-texto">
+              <p class="cartao-selo">Interface</p>
+              <h3><a href="https://github.com/NickSantos18/bravion-vale" target="_blank" rel="noopener">Monitoramento logístico portuário</a></h3>
+              <p>Três módulos: login por cartão corporativo, agendamento de transporte por linha e um console onde o supervisor marca bloqueios e alertas direto no mapa, desenhando em canvas.</p>
+              <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>CSS</li></ul>
+            </div>
+          </article>
+
+          <article class="cartao" style="--tom:#ff4b4b">
+            <div class="cartao-midia">
+              <button class="print zoom" data-src="midia/senai-desktop.jpg" aria-label="Ampliar o site do SENAI no computador"><img src="midia/senai-desktop.jpg" alt="Site do SENAI no computador" loading="lazy"></button>
+              <button class="print zoom mini alto" data-src="midia/senai-celular.jpg" aria-label="Ampliar o site do SENAI no celular"><img src="midia/senai-celular.jpg" alt="Site do SENAI no celular" loading="lazy"></button>
+            </div>
+            <div class="cartao-texto">
+              <p class="cartao-selo">Responsividade</p>
+              <h3><a href="https://github.com/NickSantos18/Site_do_Senai" target="_blank" rel="noopener">Site do SENAI responsivo</a></h3>
+              <p>Réplica com breakpoints para celular, tablet e computador, menu hambúrguer e grids que mudam de uma para três colunas.</p>
+              <ul class="tags"><li>HTML semântico</li><li>Flexbox</li><li>Grid</li></ul>
+            </div>
+          </article>
+
+          <article class="cartao" style="--tom:#f47521">
+            <div class="cartao-midia">
+              <button class="print zoom" data-src="midia/crunchyroll-replica.jpg" aria-label="Ampliar a réplica da Crunchyroll"><img src="midia/crunchyroll-replica.jpg" alt="Réplica da página inicial da Crunchyroll" loading="lazy"></button>
+            </div>
+            <div class="cartao-texto">
+              <p class="cartao-selo">Estudo de layout</p>
+              <h3><a href="https://github.com/NickSantos18/Site_crunchyroll" target="_blank" rel="noopener">Réplica da Crunchyroll</a></h3>
+              <p>Navbar, destaque principal e vitrine de animes reproduzidos só com HTML e CSS, para treinar fidelidade visual.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+            </div>
+          </article>
+
+          <article class="cartao cartao-fim">
+            <p class="cartao-selo">E tem mais</p>
+            <h3>71 repositórios no total</h3>
+            <p>Aulas, testes, apps mobile e experimentos. Tudo aberto.</p>
+            <a class="botao magnetico" href="https://github.com/NickSantos18?tab=repositories" target="_blank" rel="noopener">Ver todos no GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJETOS MENORES ================= -->
+    <section class="menores" aria-labelledby="menores-titulo">
+      <h2 id="menores-titulo" class="titulo-medio">Apps, testes e segurança</h2>
+      <div class="menores-grade">
+        <a class="menor" href="https://github.com/NickSantos18/aula_react08" target="_blank" rel="noopener">
+          <span class="menor-tipo">React Native</span>
+          <h3>SENAI Bank</h3>
+          <p>App de controle financeiro com login, receitas e despesas, saldo calculado na hora, filtros e dados salvos em SQLite.</p>
+        </a>
+        <a class="menor" href="https://github.com/NickSantos18/React-naive" target="_blank" rel="noopener">
+          <span class="menor-tipo">React Native</span>
+          <h3>Traço Vivo</h3>
+          <p>Catálogo de tatuagens com filtro por estilo, busca e modal de detalhes para agendar sessão.</p>
+        </a>
+        <a class="menor" href="https://github.com/NickSantos18/sentinel-alvo-proxy" target="_blank" rel="noopener">
+          <span class="menor-tipo">Node.js</span>
+          <h3>Sentinel: proxy de alvo</h3>
+          <p>Proxy sem dependências que prova a posse de um ambiente de teste (OWASP Juice Shop) sem mexer no sistema original.</p>
+        </a>
+        <a class="menor" href="https://github.com/NickSantos18/Teste_de_software" target="_blank" rel="noopener">
+          <span class="menor-tipo">Testes</span>
+          <h3>Teste do carrinho</h3>
+          <p>Regras de cupom, frete grátis e entradas inválidas cobertas por testes automatizados e de caixa-preta.</p>
+        </a>
+        <a class="menor" href="https://github.com/NickSantos18/pokelocadora" target="_blank" rel="noopener">
+          <span class="menor-tipo">PHP</span>
+          <h3>PokeLocadora</h3>
+          <p>Aluguel de cartas Pokémon TCG com visão de cliente e de admin, diária calculada pela raridade.</p>
+        </a>
+        <a class="menor" href="https://github.com/NickSantos18/Formulario-pokemon" target="_blank" rel="noopener">
+          <span class="menor-tipo">PHP</span>
+          <h3>Pokédex em formulário</h3>
+          <p>Cadastrar, editar e “liberar” Pokémons de uma tabela MySQL. Meu primeiro CRUD completo.</p>
+        </a>
+      </div>
+
+      <div class="recentes">
+        <h3 class="subtitulo">Mexi recentemente</h3>
+        <ul id="lista-recentes" class="recentes-lista">
+          <li class="carregando">Buscando no GitHub…</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= TRAJETÓRIA ================= -->
+    <section class="trajetoria" id="trajetoria" aria-labelledby="trajetoria-titulo">
+      <h2 id="trajetoria-titulo" class="titulo-grande">Do primeiro commit até aqui</h2>
+      <div class="linha-tempo">
+        <div class="linha-progresso" aria-hidden="true"><span></span></div>
+        <ol>
+          <li><time datetime="2025-03">mar 2025</time><p>Primeiro repositório, numa aula de Git e versionamento.</p></li>
+          <li><time datetime="2025-08">ago 2025</time><p>HTML e CSS: réplicas de sites e o primeiro layout responsivo.</p></li>
+          <li><time datetime="2025-10">out 2025</time><p>PHP e MySQL: Pokédex, quiz e os primeiros CRUDs.</p></li>
+          <li><time datetime="2026-02">fev 2026</time><p>JavaScript a fundo: treze aulas de lógica e DOM, depois orientação a objetos.</p></li>
+          <li><time datetime="2026-05">mai 2026</time><p>Projeto Integrador Lumière Decor, em equipe e com SCRUM.</p></li>
+          <li><time datetime="2026-08">ago 2026</time><p>React Native, testes de software e o primeiro trabalho com segurança.</p></li>
+          <li class="agora"><time datetime="2026-10">out 2026</time><p>Spectra Link Guard no ar: Python, Postgres, deploy e vídeos.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="contato" id="contato" aria-labelledby="contato-titulo">
+      <h2 id="contato-titulo" class="titulo-gigante contato-titulo" data-split>Bora conversar?</h2>
+      <p>Estou procurando estágio e projetos para aprender com gente experiente. Me chama.</p>
+      <div class="contato-links">
+        <a class="contato-link magnetico" href="https://www.linkedin.com/in/nicolas-fernandes123/" target="_blank" rel="noopener">
+          <span>LinkedIn</span><small>/in/nicolas-fernandes123</small>
+        </a>
+        <a class="contato-link magnetico" href="https://github.com/NickSantos18" target="_blank" rel="noopener">
+          <span>GitHub</span><small>/NickSantos18</small>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Nicolas Fernandes Santos, 2026</p>
+    <p>Feito à mão com HTML, CSS e JavaScript</p>
+    <a href="#inicio">Voltar ao topo</a>
+  </footer>
+
+  <!-- Visualizador de prints -->
+  <dialog class="visor" id="visor" aria-label="Imagem ampliada">
+    <button class="visor-fechar" type="button" aria-label="Fechar">✕</button>
+    <img alt="">
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
